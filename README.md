@@ -32,10 +32,10 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Sorting and Searching (`21`)
+### Sorting and Searching (`23`)
 
 <details open>
-<summary><b>Click to expand / collapse (21 problems)</b></summary>
+<summary><b>Click to expand / collapse (23 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
@@ -45,21 +45,23 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 | 04 | [Distinct Numbers](https://cses.fi/problemset/task/1621) | [`Distinct Numbers.cpp`](./Sorting%20and%20Searching/Distinct%20Numbers.cpp) | [`1621`](https://cses.fi/problemset/task/1621) |
 | 05 | [Factory Machines](https://cses.fi/problemset/task/1620) | [`Factory Machines.cpp`](./Sorting%20and%20Searching/Factory%20Machines.cpp) | [`1620`](https://cses.fi/problemset/task/1620) |
 | 06 | [Ferris Wheel](https://cses.fi/problemset/task/1090) | [`Ferris Wheel.cpp`](./Sorting%20and%20Searching/Ferris%20Wheel.cpp) | [`1090`](https://cses.fi/problemset/task/1090) |
-| 07 | [Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | [`Maximum Subarray Sum.cpp`](./Sorting%20and%20Searching/Maximum%20Subarray%20Sum.cpp) | [`1643`](https://cses.fi/problemset/task/1643) |
-| 08 | [Missing Coin Sum](https://cses.fi/problemset/task/2183) | [`Missing Coin Sum.cpp`](./Sorting%20and%20Searching/Missing%20Coin%20Sum.cpp) | [`2183`](https://cses.fi/problemset/task/2183) |
-| 09 | [Movie Festival](https://cses.fi/problemset/task/1629) | [`Movie Festival.cpp`](./Sorting%20and%20Searching/Movie%20Festival.cpp) | [`1629`](https://cses.fi/problemset/task/1629) |
-| 10 | [Nearest Smaller Values](https://cses.fi/problemset/task/1645) | [`Nearest Smaller Values.cpp`](./Sorting%20and%20Searching/Nearest%20Smaller%20Values.cpp) | [`1645`](https://cses.fi/problemset/task/1645) |
-| 11 | [Playlist](https://cses.fi/problemset/task/1141) | [`Playlist.cpp`](./Sorting%20and%20Searching/Playlist.cpp) | [`1141`](https://cses.fi/problemset/task/1141) |
-| 12 | [Restaurant Customers](https://cses.fi/problemset/task/1619) | [`Restaurant Customers.cpp`](./Sorting%20and%20Searching/Restaurant%20Customers.cpp) | [`1619`](https://cses.fi/problemset/task/1619) |
-| 13 | [Stick Lengths](https://cses.fi/problemset/task/1074) | [`Stick Lengths.cpp`](./Sorting%20and%20Searching/Stick%20Lengths.cpp) | [`1074`](https://cses.fi/problemset/task/1074) |
-| 14 | [Subarray Divisibility](https://cses.fi/problemset/task/1662) | [`Subarray Divisibility.cpp`](./Sorting%20and%20Searching/Subarray%20Divisibility.cpp) | [`1662`](https://cses.fi/problemset/task/1662) |
-| 15 | [Subarray Sums I](https://cses.fi/problemset/task/1660) | [`Subarray Sums I.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20I.cpp) | [`1660`](https://cses.fi/problemset/task/1660) |
-| 16 | [Subarray Sums II](https://cses.fi/problemset/task/1661) | [`Subarray Sums II.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20II.cpp) | [`1661`](https://cses.fi/problemset/task/1661) |
-| 17 | [Sum of Four Values](https://cses.fi/problemset/task/1642) | [`Sum of Four Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Four%20Values.cpp) | [`1642`](https://cses.fi/problemset/task/1642) |
-| 18 | [Sum of Three Values](https://cses.fi/problemset/task/1641) | [`Sum of Three Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Three%20Values.cpp) | [`1641`](https://cses.fi/problemset/task/1641) |
-| 19 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | [`Sum of Two Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Two%20Values.cpp) | [`1640`](https://cses.fi/problemset/task/1640) |
-| 20 | [Towers](https://cses.fi/problemset/task/1073) | [`Towers.cpp`](./Sorting%20and%20Searching/Towers.cpp) | [`1073`](https://cses.fi/problemset/task/1073) |
-| 21 | [Traffic Lights](https://cses.fi/problemset/task/1163) | [`Traffic Lights.cpp`](./Sorting%20and%20Searching/Traffic%20Lights.cpp) | [`1163`](https://cses.fi/problemset/task/1163) |
+| 07 | [Josephus Problem I](https://cses.fi/problemset/task/2162) | [`Josephus Problem I.cpp`](./Sorting%20and%20Searching/Josephus%20Problem%20I.cpp) | [`2162`](https://cses.fi/problemset/task/2162) |
+| 08 | [Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | [`Maximum Subarray Sum.cpp`](./Sorting%20and%20Searching/Maximum%20Subarray%20Sum.cpp) | [`1643`](https://cses.fi/problemset/task/1643) |
+| 09 | [Missing Coin Sum](https://cses.fi/problemset/task/2183) | [`Missing Coin Sum.cpp`](./Sorting%20and%20Searching/Missing%20Coin%20Sum.cpp) | [`2183`](https://cses.fi/problemset/task/2183) |
+| 10 | [Movie Festival](https://cses.fi/problemset/task/1629) | [`Movie Festival.cpp`](./Sorting%20and%20Searching/Movie%20Festival.cpp) | [`1629`](https://cses.fi/problemset/task/1629) |
+| 11 | [Nearest Smaller Values](https://cses.fi/problemset/task/1645) | [`Nearest Smaller Values.cpp`](./Sorting%20and%20Searching/Nearest%20Smaller%20Values.cpp) | [`1645`](https://cses.fi/problemset/task/1645) |
+| 12 | [Playlist](https://cses.fi/problemset/task/1141) | [`Playlist.cpp`](./Sorting%20and%20Searching/Playlist.cpp) | [`1141`](https://cses.fi/problemset/task/1141) |
+| 13 | [Restaurant Customers](https://cses.fi/problemset/task/1619) | [`Restaurant Customers.cpp`](./Sorting%20and%20Searching/Restaurant%20Customers.cpp) | [`1619`](https://cses.fi/problemset/task/1619) |
+| 14 | [Room Allocation](https://cses.fi/problemset/task/1164) | [`Room Allocation.cpp`](./Sorting%20and%20Searching/Room%20Allocation.cpp) | [`1164`](https://cses.fi/problemset/task/1164) |
+| 15 | [Stick Lengths](https://cses.fi/problemset/task/1074) | [`Stick Lengths.cpp`](./Sorting%20and%20Searching/Stick%20Lengths.cpp) | [`1074`](https://cses.fi/problemset/task/1074) |
+| 16 | [Subarray Divisibility](https://cses.fi/problemset/task/1662) | [`Subarray Divisibility.cpp`](./Sorting%20and%20Searching/Subarray%20Divisibility.cpp) | [`1662`](https://cses.fi/problemset/task/1662) |
+| 17 | [Subarray Sums I](https://cses.fi/problemset/task/1660) | [`Subarray Sums I.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20I.cpp) | [`1660`](https://cses.fi/problemset/task/1660) |
+| 18 | [Subarray Sums II](https://cses.fi/problemset/task/1661) | [`Subarray Sums II.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20II.cpp) | [`1661`](https://cses.fi/problemset/task/1661) |
+| 19 | [Sum of Four Values](https://cses.fi/problemset/task/1642) | [`Sum of Four Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Four%20Values.cpp) | [`1642`](https://cses.fi/problemset/task/1642) |
+| 20 | [Sum of Three Values](https://cses.fi/problemset/task/1641) | [`Sum of Three Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Three%20Values.cpp) | [`1641`](https://cses.fi/problemset/task/1641) |
+| 21 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | [`Sum of Two Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Two%20Values.cpp) | [`1640`](https://cses.fi/problemset/task/1640) |
+| 22 | [Towers](https://cses.fi/problemset/task/1073) | [`Towers.cpp`](./Sorting%20and%20Searching/Towers.cpp) | [`1073`](https://cses.fi/problemset/task/1073) |
+| 23 | [Traffic Lights](https://cses.fi/problemset/task/1163) | [`Traffic Lights.cpp`](./Sorting%20and%20Searching/Traffic%20Lights.cpp) | [`1163`](https://cses.fi/problemset/task/1163) |
 
 </details>
 
@@ -81,10 +83,10 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Graph Algorithms (`9`)
+### Graph Algorithms (`10`)
 
 <details open>
-<summary><b>Click to expand / collapse (9 problems)</b></summary>
+<summary><b>Click to expand / collapse (10 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
@@ -94,9 +96,10 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 | 04 | [Labyrinth](https://cses.fi/problemset/task/1193) | [`Labyrinth.cpp`](./Graph%20Algorithms/Labyrinth.cpp) | [`1193`](https://cses.fi/problemset/task/1193) |
 | 05 | [Message Route](https://cses.fi/problemset/task/1667) | [`Message Route.cpp`](./Graph%20Algorithms/Message%20Route.cpp) | [`1667`](https://cses.fi/problemset/task/1667) |
 | 06 | [Monsters](https://cses.fi/problemset/task/1194) | [`Monsters.cpp`](./Graph%20Algorithms/Monsters.cpp) | [`1194`](https://cses.fi/problemset/task/1194) |
-| 07 | [Round Trip](https://cses.fi/problemset/task/1669) | [`Round Trip.cpp`](./Graph%20Algorithms/Round%20Trip.cpp) | [`1669`](https://cses.fi/problemset/task/1669) |
-| 08 | [Shortest Routes I](https://cses.fi/problemset/task/1671) | [`Shortest Routes I.cpp`](./Graph%20Algorithms/Shortest%20Routes%20I.cpp) | [`1671`](https://cses.fi/problemset/task/1671) |
-| 09 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | [`Shortest Routes II.cpp`](./Graph%20Algorithms/Shortest%20Routes%20II.cpp) | [`1672`](https://cses.fi/problemset/task/1672) |
+| 07 | [Road Construction](https://cses.fi/problemset/task/1676) | [`Road Construction.cpp`](./Graph%20Algorithms/Road%20Construction.cpp) | [`1676`](https://cses.fi/problemset/task/1676) |
+| 08 | [Round Trip](https://cses.fi/problemset/task/1669) | [`Round Trip.cpp`](./Graph%20Algorithms/Round%20Trip.cpp) | [`1669`](https://cses.fi/problemset/task/1669) |
+| 09 | [Shortest Routes I](https://cses.fi/problemset/task/1671) | [`Shortest Routes I.cpp`](./Graph%20Algorithms/Shortest%20Routes%20I.cpp) | [`1671`](https://cses.fi/problemset/task/1671) |
+| 10 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | [`Shortest Routes II.cpp`](./Graph%20Algorithms/Shortest%20Routes%20II.cpp) | [`1672`](https://cses.fi/problemset/task/1672) |
 
 </details>
 
@@ -128,16 +131,17 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Mathematics (`3`)
+### Mathematics (`4`)
 
 <details open>
-<summary><b>Click to expand / collapse (3 problems)</b></summary>
+<summary><b>Click to expand / collapse (4 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
-| 01 | [Common Divisors](https://cses.fi/problemset/task/1081) | [`Common Divisors.cpp`](./Mathematics/Common%20Divisors.cpp) | [`1081`](https://cses.fi/problemset/task/1081) |
-| 02 | [Counting Divisors](https://cses.fi/problemset/task/1713) | [`Counting Divisors.cpp`](./Mathematics/Counting%20Divisors.cpp) | [`1713`](https://cses.fi/problemset/task/1713) |
-| 03 | [Exponentiation](https://cses.fi/problemset/task/1095) | [`Exponentiation.cpp`](./Mathematics/Exponentiation.cpp) | [`1095`](https://cses.fi/problemset/task/1095) |
+| 01 | [Binomial Coefficients](https://cses.fi/problemset/task/1079) | [`Binomial Coefficients.cpp`](./Mathematics/Binomial%20Coefficients.cpp) | [`1079`](https://cses.fi/problemset/task/1079) |
+| 02 | [Common Divisors](https://cses.fi/problemset/task/1081) | [`Common Divisors.cpp`](./Mathematics/Common%20Divisors.cpp) | [`1081`](https://cses.fi/problemset/task/1081) |
+| 03 | [Counting Divisors](https://cses.fi/problemset/task/1713) | [`Counting Divisors.cpp`](./Mathematics/Counting%20Divisors.cpp) | [`1713`](https://cses.fi/problemset/task/1713) |
+| 04 | [Exponentiation](https://cses.fi/problemset/task/1095) | [`Exponentiation.cpp`](./Mathematics/Exponentiation.cpp) | [`1095`](https://cses.fi/problemset/task/1095) |
 
 </details>
 
@@ -166,14 +170,15 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Additional Problems I (`1`)
+### Additional Problems I (`2`)
 
 <details open>
-<summary><b>Click to expand / collapse (1 problems)</b></summary>
+<summary><b>Click to expand / collapse (2 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
-| 01 | [Multiplication Table](https://cses.fi/problemset/task/2422) | [`Multiplication Table.cpp`](./Additional%20Problems%20I/Multiplication%20Table.cpp) | [`2422`](https://cses.fi/problemset/task/2422) |
+| 01 | [Advertisement](https://cses.fi/problemset/task/1142) | [`Advertisement.cpp`](./Additional%20Problems%20I/Advertisement.cpp) | [`1142`](https://cses.fi/problemset/task/1142) |
+| 02 | [Multiplication Table](https://cses.fi/problemset/task/2422) | [`Multiplication Table.cpp`](./Additional%20Problems%20I/Multiplication%20Table.cpp) | [`2422`](https://cses.fi/problemset/task/2422) |
 
 </details>
 
