@@ -83,23 +83,26 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Graph Algorithms (`10`)
+### Graph Algorithms (`13`)
 
 <details open>
-<summary><b>Click to expand / collapse (10 problems)</b></summary>
+<summary><b>Click to expand / collapse (13 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
 | 01 | [Building Roads](https://cses.fi/problemset/task/1666) | [`Building Roads.cpp`](./Graph%20Algorithms/Building%20Roads.cpp) | [`1666`](https://cses.fi/problemset/task/1666) |
 | 02 | [Building Teams](https://cses.fi/problemset/task/1668) | [`Building Teams.cpp`](./Graph%20Algorithms/Building%20Teams.cpp) | [`1668`](https://cses.fi/problemset/task/1668) |
 | 03 | [Counting Rooms](https://cses.fi/problemset/task/1192) | [`Counting Rooms.cpp`](./Graph%20Algorithms/Counting%20Rooms.cpp) | [`1192`](https://cses.fi/problemset/task/1192) |
-| 04 | [Labyrinth](https://cses.fi/problemset/task/1193) | [`Labyrinth.cpp`](./Graph%20Algorithms/Labyrinth.cpp) | [`1193`](https://cses.fi/problemset/task/1193) |
-| 05 | [Message Route](https://cses.fi/problemset/task/1667) | [`Message Route.cpp`](./Graph%20Algorithms/Message%20Route.cpp) | [`1667`](https://cses.fi/problemset/task/1667) |
-| 06 | [Monsters](https://cses.fi/problemset/task/1194) | [`Monsters.cpp`](./Graph%20Algorithms/Monsters.cpp) | [`1194`](https://cses.fi/problemset/task/1194) |
-| 07 | [Road Construction](https://cses.fi/problemset/task/1676) | [`Road Construction.cpp`](./Graph%20Algorithms/Road%20Construction.cpp) | [`1676`](https://cses.fi/problemset/task/1676) |
-| 08 | [Round Trip](https://cses.fi/problemset/task/1669) | [`Round Trip.cpp`](./Graph%20Algorithms/Round%20Trip.cpp) | [`1669`](https://cses.fi/problemset/task/1669) |
-| 09 | [Shortest Routes I](https://cses.fi/problemset/task/1671) | [`Shortest Routes I.cpp`](./Graph%20Algorithms/Shortest%20Routes%20I.cpp) | [`1671`](https://cses.fi/problemset/task/1671) |
-| 10 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | [`Shortest Routes II.cpp`](./Graph%20Algorithms/Shortest%20Routes%20II.cpp) | [`1672`](https://cses.fi/problemset/task/1672) |
+| 04 | [Course Schedule](https://cses.fi/problemset/task/1679) | [`Course Schedule.cpp`](./Graph%20Algorithms/Course%20Schedule.cpp) | [`1679`](https://cses.fi/problemset/task/1679) |
+| 05 | [Flight Discount](https://cses.fi/problemset/task/1195) | [`Flight Discount.cpp`](./Graph%20Algorithms/Flight%20Discount.cpp) | [`1195`](https://cses.fi/problemset/task/1195) |
+| 06 | [Labyrinth](https://cses.fi/problemset/task/1193) | [`Labyrinth.cpp`](./Graph%20Algorithms/Labyrinth.cpp) | [`1193`](https://cses.fi/problemset/task/1193) |
+| 07 | [Message Route](https://cses.fi/problemset/task/1667) | [`Message Route.cpp`](./Graph%20Algorithms/Message%20Route.cpp) | [`1667`](https://cses.fi/problemset/task/1667) |
+| 08 | [Monsters](https://cses.fi/problemset/task/1194) | [`Monsters.cpp`](./Graph%20Algorithms/Monsters.cpp) | [`1194`](https://cses.fi/problemset/task/1194) |
+| 09 | [Road Construction](https://cses.fi/problemset/task/1676) | [`Road Construction.cpp`](./Graph%20Algorithms/Road%20Construction.cpp) | [`1676`](https://cses.fi/problemset/task/1676) |
+| 10 | [Road Reparation](https://cses.fi/problemset/task/1675) | [`Road Reparation.cpp`](./Graph%20Algorithms/Road%20Reparation.cpp) | [`1675`](https://cses.fi/problemset/task/1675) |
+| 11 | [Round Trip](https://cses.fi/problemset/task/1669) | [`Round Trip.cpp`](./Graph%20Algorithms/Round%20Trip.cpp) | [`1669`](https://cses.fi/problemset/task/1669) |
+| 12 | [Shortest Routes I](https://cses.fi/problemset/task/1671) | [`Shortest Routes I.cpp`](./Graph%20Algorithms/Shortest%20Routes%20I.cpp) | [`1671`](https://cses.fi/problemset/task/1671) |
+| 13 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | [`Shortest Routes II.cpp`](./Graph%20Algorithms/Shortest%20Routes%20II.cpp) | [`1672`](https://cses.fi/problemset/task/1672) |
 
 </details>
 
