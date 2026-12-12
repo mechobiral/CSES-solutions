@@ -83,10 +83,10 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Graph Algorithms (`13`)
+### Graph Algorithms (`14`)
 
 <details open>
-<summary><b>Click to expand / collapse (13 problems)</b></summary>
+<summary><b>Click to expand / collapse (14 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
@@ -95,14 +95,15 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 | 03 | [Counting Rooms](https://cses.fi/problemset/task/1192) | [`Counting Rooms.cpp`](./Graph%20Algorithms/Counting%20Rooms.cpp) | [`1192`](https://cses.fi/problemset/task/1192) |
 | 04 | [Course Schedule](https://cses.fi/problemset/task/1679) | [`Course Schedule.cpp`](./Graph%20Algorithms/Course%20Schedule.cpp) | [`1679`](https://cses.fi/problemset/task/1679) |
 | 05 | [Flight Discount](https://cses.fi/problemset/task/1195) | [`Flight Discount.cpp`](./Graph%20Algorithms/Flight%20Discount.cpp) | [`1195`](https://cses.fi/problemset/task/1195) |
-| 06 | [Labyrinth](https://cses.fi/problemset/task/1193) | [`Labyrinth.cpp`](./Graph%20Algorithms/Labyrinth.cpp) | [`1193`](https://cses.fi/problemset/task/1193) |
-| 07 | [Message Route](https://cses.fi/problemset/task/1667) | [`Message Route.cpp`](./Graph%20Algorithms/Message%20Route.cpp) | [`1667`](https://cses.fi/problemset/task/1667) |
-| 08 | [Monsters](https://cses.fi/problemset/task/1194) | [`Monsters.cpp`](./Graph%20Algorithms/Monsters.cpp) | [`1194`](https://cses.fi/problemset/task/1194) |
-| 09 | [Road Construction](https://cses.fi/problemset/task/1676) | [`Road Construction.cpp`](./Graph%20Algorithms/Road%20Construction.cpp) | [`1676`](https://cses.fi/problemset/task/1676) |
-| 10 | [Road Reparation](https://cses.fi/problemset/task/1675) | [`Road Reparation.cpp`](./Graph%20Algorithms/Road%20Reparation.cpp) | [`1675`](https://cses.fi/problemset/task/1675) |
-| 11 | [Round Trip](https://cses.fi/problemset/task/1669) | [`Round Trip.cpp`](./Graph%20Algorithms/Round%20Trip.cpp) | [`1669`](https://cses.fi/problemset/task/1669) |
-| 12 | [Shortest Routes I](https://cses.fi/problemset/task/1671) | [`Shortest Routes I.cpp`](./Graph%20Algorithms/Shortest%20Routes%20I.cpp) | [`1671`](https://cses.fi/problemset/task/1671) |
-| 13 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | [`Shortest Routes II.cpp`](./Graph%20Algorithms/Shortest%20Routes%20II.cpp) | [`1672`](https://cses.fi/problemset/task/1672) |
+| 06 | [High Score](https://cses.fi/problemset/task/1673) | [`High Score.cpp`](./Graph%20Algorithms/High%20Score.cpp) | [`1673`](https://cses.fi/problemset/task/1673) |
+| 07 | [Labyrinth](https://cses.fi/problemset/task/1193) | [`Labyrinth.cpp`](./Graph%20Algorithms/Labyrinth.cpp) | [`1193`](https://cses.fi/problemset/task/1193) |
+| 08 | [Message Route](https://cses.fi/problemset/task/1667) | [`Message Route.cpp`](./Graph%20Algorithms/Message%20Route.cpp) | [`1667`](https://cses.fi/problemset/task/1667) |
+| 09 | [Monsters](https://cses.fi/problemset/task/1194) | [`Monsters.cpp`](./Graph%20Algorithms/Monsters.cpp) | [`1194`](https://cses.fi/problemset/task/1194) |
+| 10 | [Road Construction](https://cses.fi/problemset/task/1676) | [`Road Construction.cpp`](./Graph%20Algorithms/Road%20Construction.cpp) | [`1676`](https://cses.fi/problemset/task/1676) |
+| 11 | [Road Reparation](https://cses.fi/problemset/task/1675) | [`Road Reparation.cpp`](./Graph%20Algorithms/Road%20Reparation.cpp) | [`1675`](https://cses.fi/problemset/task/1675) |
+| 12 | [Round Trip](https://cses.fi/problemset/task/1669) | [`Round Trip.cpp`](./Graph%20Algorithms/Round%20Trip.cpp) | [`1669`](https://cses.fi/problemset/task/1669) |
+| 13 | [Shortest Routes I](https://cses.fi/problemset/task/1671) | [`Shortest Routes I.cpp`](./Graph%20Algorithms/Shortest%20Routes%20I.cpp) | [`1671`](https://cses.fi/problemset/task/1671) |
+| 14 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | [`Shortest Routes II.cpp`](./Graph%20Algorithms/Shortest%20Routes%20II.cpp) | [`1672`](https://cses.fi/problemset/task/1672) |
 
 </details>
 
@@ -196,15 +197,16 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Sliding Window Problems (`2`)
+### Sliding Window Problems (`3`)
 
 <details open>
-<summary><b>Click to expand / collapse (2 problems)</b></summary>
+<summary><b>Click to expand / collapse (3 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
-| 01 | [Sliding Window Sum](https://cses.fi/problemset/task/3220) | [`Sliding Window Sum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Sum.cpp) | [`3220`](https://cses.fi/problemset/task/3220) |
-| 02 | [Sliding Window Xor](https://cses.fi/problemset/task/3426) | [`Sliding Window Xor.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Xor.cpp) | [`3426`](https://cses.fi/problemset/task/3426) |
+| 01 | [Sliding Window Minimum](https://cses.fi/problemset/task/3221) | [`Sliding Window Minimum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Minimum.cpp) | [`3221`](https://cses.fi/problemset/task/3221) |
+| 02 | [Sliding Window Sum](https://cses.fi/problemset/task/3220) | [`Sliding Window Sum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Sum.cpp) | [`3220`](https://cses.fi/problemset/task/3220) |
+| 03 | [Sliding Window Xor](https://cses.fi/problemset/task/3426) | [`Sliding Window Xor.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Xor.cpp) | [`3426`](https://cses.fi/problemset/task/3426) |
 
 </details>
 
@@ -216,5 +218,16 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
 | 01 | [Graph Girth](https://cses.fi/problemset/task/1707) | [`Graph Girth.cpp`](./Advanced%20Graph%20Problems/Graph%20Girth.cpp) | [`1707`](https://cses.fi/problemset/task/1707) |
+
+</details>
+
+### Bitwise Operations (`1`)
+
+<details open>
+<summary><b>Click to expand / collapse (1 problems)</b></summary>
+
+| # | Problem | Solution | Task |
+| :-: | :-- | :-- | :-: |
+| 01 | [Counting Bits](https://cses.fi/problemset/task/1146) | [`Counting Bits.cpp`](./Bitwise%20Operations/Counting%20Bits.cpp) | [`1146`](https://cses.fi/problemset/task/1146) |
 
 </details>
