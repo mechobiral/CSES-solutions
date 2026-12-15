@@ -2,6 +2,8 @@
 
 CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
+Total solved: 93
+
 ### Introductory Problems (`20`)
 
 <details open>
@@ -174,26 +176,28 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
 </details>
 
-### Additional Problems I (`2`)
+### Additional Problems I (`3`)
+
+<details open>
+<summary><b>Click to expand / collapse (3 problems)</b></summary>
+
+| # | Problem | Solution | Task |
+| :-: | :-- | :-- | :-: |
+| 01 | [Advertisement](https://cses.fi/problemset/task/1142) | [`Advertisement.cpp`](./Additional%20Problems%20I/Advertisement.cpp) | [`1142`](https://cses.fi/problemset/task/1142) |
+| 02 | [Multiplication Table](https://cses.fi/problemset/task/2422) | [`Multiplication Table.cpp`](./Additional%20Problems%20I/Multiplication%20Table.cpp) | [`2422`](https://cses.fi/problemset/task/2422) |
+| 03 | [Shortest Subsequence](https://cses.fi/problemset/task/1087) | [`Shortest Subsequence.cpp`](./Additional%20Problems%20I/Shortest%20Subsequence.cpp) | [`1087`](https://cses.fi/problemset/task/1087) |
+
+</details>
+
+### Interactive Problems (`2`)
 
 <details open>
 <summary><b>Click to expand / collapse (2 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
-| 01 | [Advertisement](https://cses.fi/problemset/task/1142) | [`Advertisement.cpp`](./Additional%20Problems%20I/Advertisement.cpp) | [`1142`](https://cses.fi/problemset/task/1142) |
-| 02 | [Multiplication Table](https://cses.fi/problemset/task/2422) | [`Multiplication Table.cpp`](./Additional%20Problems%20I/Multiplication%20Table.cpp) | [`2422`](https://cses.fi/problemset/task/2422) |
-
-</details>
-
-### Interactive Problems (`1`)
-
-<details open>
-<summary><b>Click to expand / collapse (1 problems)</b></summary>
-
-| # | Problem | Solution | Task |
-| :-: | :-- | :-- | :-: |
 | 01 | [Hidden Integer](https://cses.fi/problemset/task/3112) | [`Hidden Integer.cpp`](./Interactive%20problems/Hidden%20Integer.cpp) | [`3112`](https://cses.fi/problemset/task/3112) |
+| 02 | [Hidden Permutation](https://cses.fi/problemset/task/3139) | [`Hidden Permutation.cpp`](./Interactive%20problems/Hidden%20Permutation.cpp) | [`3139`](https://cses.fi/problemset/task/3139) |
 
 </details>
 
@@ -229,5 +233,16 @@ CSES Profile: [mechobiral](https://cses.fi/user/523630)
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
 | 01 | [Counting Bits](https://cses.fi/problemset/task/1146) | [`Counting Bits.cpp`](./Bitwise%20Operations/Counting%20Bits.cpp) | [`1146`](https://cses.fi/problemset/task/1146) |
+
+</details>
+
+### Additional Problems II (`1`)
+
+<details open>
+<summary><b>Click to expand / collapse (1 problems)</b></summary>
+
+| # | Problem | Solution | Task |
+| :-: | :-- | :-- | :-: |
+| 01 | [Stick Divisions](https://cses.fi/problemset/task/1161) | [`Stick Divisions.cpp`](./Additional%20Problems%20II/Stick%20Divisions.cpp) | [`1161`](https://cses.fi/problemset/task/1161) |
 
 </details>
