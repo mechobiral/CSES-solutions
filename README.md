@@ -2,12 +2,12 @@
 
 CSES Profile: [mechobiral](https://cses.fi/user/523630)
 
-Total solved: 93
+Total solved: 100
 
-### Introductory Problems (`20`)
+### Introductory Problems (`21`)
 
 <details open>
-<summary><b>Click to expand / collapse (20 problems)</b></summary>
+<summary><b>Click to expand / collapse (21 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
@@ -21,56 +21,60 @@ Total solved: 93
 | 08 | [Grid Coloring I](https://cses.fi/problemset/task/3311) | [`Grid Coloring I.cpp`](./Introductory%20Problems/Grid%20Coloring%20I.cpp) | [`3311`](https://cses.fi/problemset/task/3311) |
 | 09 | [Increasing Array](https://cses.fi/problemset/task/1094) | [`Increasing Array.cpp`](./Introductory%20Problems/Increasing%20Array.cpp) | [`1094`](https://cses.fi/problemset/task/1094) |
 | 10 | [Knight Moves Grid](https://cses.fi/problemset/task/3217) | [`Knight Moves Grid.cpp`](./Introductory%20Problems/Knight%20Moves%20Grid.cpp) | [`3217`](https://cses.fi/problemset/task/3217) |
-| 11 | [Missing Number](https://cses.fi/problemset/task/1083) | [`Missing Number.cpp`](./Introductory%20Problems/Missing%20Number.cpp) | [`1083`](https://cses.fi/problemset/task/1083) |
-| 12 | [Number Spiral](https://cses.fi/problemset/task/1071) | [`Number Spiral.cpp`](./Introductory%20Problems/Number%20Spiral.cpp) | [`1071`](https://cses.fi/problemset/task/1071) |
-| 13 | [Palindrome Reorder](https://cses.fi/problemset/task/1755) | [`Palindrome Reorder.cpp`](./Introductory%20Problems/Palindrome%20Reorder.cpp) | [`1755`](https://cses.fi/problemset/task/1755) |
-| 14 | [Permutations](https://cses.fi/problemset/task/1070) | [`Permutations.cpp`](./Introductory%20Problems/Permutations.cpp) | [`1070`](https://cses.fi/problemset/task/1070) |
-| 15 | [Repetitions](https://cses.fi/problemset/task/1069) | [`Repetitions.cpp`](./Introductory%20Problems/Repetitions.cpp) | [`1069`](https://cses.fi/problemset/task/1069) |
-| 16 | [Tower of Hanoi](https://cses.fi/problemset/task/2165) | [`Tower of Hanoi.cpp`](./Introductory%20Problems/Tower%20of%20Hanoi.cpp) | [`2165`](https://cses.fi/problemset/task/2165) |
-| 17 | [Trailing Zeros](https://cses.fi/problemset/task/1618) | [`Trailing Zeros.cpp`](./Introductory%20Problems/Trailing%20Zeros.cpp) | [`1618`](https://cses.fi/problemset/task/1618) |
-| 18 | [Two Knights](https://cses.fi/problemset/task/1072) | [`Two Knights.cpp`](./Introductory%20Problems/Two%20Knights.cpp) | [`1072`](https://cses.fi/problemset/task/1072) |
-| 19 | [Two Sets](https://cses.fi/problemset/task/1092) | [`Two Sets.cpp`](./Introductory%20Problems/Two%20Sets.cpp) | [`1092`](https://cses.fi/problemset/task/1092) |
-| 20 | [Weird Algorithm](https://cses.fi/problemset/task/1068) | [`Weird Algorithm.cpp`](./Introductory%20Problems/Weird%20Algorithm.cpp) | [`1068`](https://cses.fi/problemset/task/1068) |
+| 11 | [Mex Grid Construction](https://cses.fi/problemset/task/3419) | [`Mex Grid Construction.cpp`](./Introductory%20Problems/Mex%20Grid%20Construction.cpp) | [`3419`](https://cses.fi/problemset/task/3419) |
+| 12 | [Missing Number](https://cses.fi/problemset/task/1083) | [`Missing Number.cpp`](./Introductory%20Problems/Missing%20Number.cpp) | [`1083`](https://cses.fi/problemset/task/1083) |
+| 13 | [Number Spiral](https://cses.fi/problemset/task/1071) | [`Number Spiral.cpp`](./Introductory%20Problems/Number%20Spiral.cpp) | [`1071`](https://cses.fi/problemset/task/1071) |
+| 14 | [Palindrome Reorder](https://cses.fi/problemset/task/1755) | [`Palindrome Reorder.cpp`](./Introductory%20Problems/Palindrome%20Reorder.cpp) | [`1755`](https://cses.fi/problemset/task/1755) |
+| 15 | [Permutations](https://cses.fi/problemset/task/1070) | [`Permutations.cpp`](./Introductory%20Problems/Permutations.cpp) | [`1070`](https://cses.fi/problemset/task/1070) |
+| 16 | [Repetitions](https://cses.fi/problemset/task/1069) | [`Repetitions.cpp`](./Introductory%20Problems/Repetitions.cpp) | [`1069`](https://cses.fi/problemset/task/1069) |
+| 17 | [Tower of Hanoi](https://cses.fi/problemset/task/2165) | [`Tower of Hanoi.cpp`](./Introductory%20Problems/Tower%20of%20Hanoi.cpp) | [`2165`](https://cses.fi/problemset/task/2165) |
+| 18 | [Trailing Zeros](https://cses.fi/problemset/task/1618) | [`Trailing Zeros.cpp`](./Introductory%20Problems/Trailing%20Zeros.cpp) | [`1618`](https://cses.fi/problemset/task/1618) |
+| 19 | [Two Knights](https://cses.fi/problemset/task/1072) | [`Two Knights.cpp`](./Introductory%20Problems/Two%20Knights.cpp) | [`1072`](https://cses.fi/problemset/task/1072) |
+| 20 | [Two Sets](https://cses.fi/problemset/task/1092) | [`Two Sets.cpp`](./Introductory%20Problems/Two%20Sets.cpp) | [`1092`](https://cses.fi/problemset/task/1092) |
+| 21 | [Weird Algorithm](https://cses.fi/problemset/task/1068) | [`Weird Algorithm.cpp`](./Introductory%20Problems/Weird%20Algorithm.cpp) | [`1068`](https://cses.fi/problemset/task/1068) |
 
 </details>
 
-### Sorting and Searching (`23`)
+### Sorting and Searching (`26`)
 
 <details open>
-<summary><b>Click to expand / collapse (23 problems)</b></summary>
+<summary><b>Click to expand / collapse (26 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
 | 01 | [Apartments](https://cses.fi/problemset/task/1084) | [`Apartments.cpp`](./Sorting%20and%20Searching/Apartments.cpp) | [`1084`](https://cses.fi/problemset/task/1084) |
-| 02 | [Collecting Numbers](https://cses.fi/problemset/task/2216) | [`Collecting Numbers.cpp`](./Sorting%20and%20Searching/Collecting%20Numbers.cpp) | [`2216`](https://cses.fi/problemset/task/2216) |
-| 03 | [Concert Tickets](https://cses.fi/problemset/task/1091) | [`Concert Tickets.cpp`](./Sorting%20and%20Searching/Concert%20Tickets.cpp) | [`1091`](https://cses.fi/problemset/task/1091) |
-| 04 | [Distinct Numbers](https://cses.fi/problemset/task/1621) | [`Distinct Numbers.cpp`](./Sorting%20and%20Searching/Distinct%20Numbers.cpp) | [`1621`](https://cses.fi/problemset/task/1621) |
-| 05 | [Factory Machines](https://cses.fi/problemset/task/1620) | [`Factory Machines.cpp`](./Sorting%20and%20Searching/Factory%20Machines.cpp) | [`1620`](https://cses.fi/problemset/task/1620) |
-| 06 | [Ferris Wheel](https://cses.fi/problemset/task/1090) | [`Ferris Wheel.cpp`](./Sorting%20and%20Searching/Ferris%20Wheel.cpp) | [`1090`](https://cses.fi/problemset/task/1090) |
-| 07 | [Josephus Problem I](https://cses.fi/problemset/task/2162) | [`Josephus Problem I.cpp`](./Sorting%20and%20Searching/Josephus%20Problem%20I.cpp) | [`2162`](https://cses.fi/problemset/task/2162) |
-| 08 | [Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | [`Maximum Subarray Sum.cpp`](./Sorting%20and%20Searching/Maximum%20Subarray%20Sum.cpp) | [`1643`](https://cses.fi/problemset/task/1643) |
-| 09 | [Missing Coin Sum](https://cses.fi/problemset/task/2183) | [`Missing Coin Sum.cpp`](./Sorting%20and%20Searching/Missing%20Coin%20Sum.cpp) | [`2183`](https://cses.fi/problemset/task/2183) |
-| 10 | [Movie Festival](https://cses.fi/problemset/task/1629) | [`Movie Festival.cpp`](./Sorting%20and%20Searching/Movie%20Festival.cpp) | [`1629`](https://cses.fi/problemset/task/1629) |
-| 11 | [Nearest Smaller Values](https://cses.fi/problemset/task/1645) | [`Nearest Smaller Values.cpp`](./Sorting%20and%20Searching/Nearest%20Smaller%20Values.cpp) | [`1645`](https://cses.fi/problemset/task/1645) |
-| 12 | [Playlist](https://cses.fi/problemset/task/1141) | [`Playlist.cpp`](./Sorting%20and%20Searching/Playlist.cpp) | [`1141`](https://cses.fi/problemset/task/1141) |
-| 13 | [Restaurant Customers](https://cses.fi/problemset/task/1619) | [`Restaurant Customers.cpp`](./Sorting%20and%20Searching/Restaurant%20Customers.cpp) | [`1619`](https://cses.fi/problemset/task/1619) |
-| 14 | [Room Allocation](https://cses.fi/problemset/task/1164) | [`Room Allocation.cpp`](./Sorting%20and%20Searching/Room%20Allocation.cpp) | [`1164`](https://cses.fi/problemset/task/1164) |
-| 15 | [Stick Lengths](https://cses.fi/problemset/task/1074) | [`Stick Lengths.cpp`](./Sorting%20and%20Searching/Stick%20Lengths.cpp) | [`1074`](https://cses.fi/problemset/task/1074) |
-| 16 | [Subarray Divisibility](https://cses.fi/problemset/task/1662) | [`Subarray Divisibility.cpp`](./Sorting%20and%20Searching/Subarray%20Divisibility.cpp) | [`1662`](https://cses.fi/problemset/task/1662) |
-| 17 | [Subarray Sums I](https://cses.fi/problemset/task/1660) | [`Subarray Sums I.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20I.cpp) | [`1660`](https://cses.fi/problemset/task/1660) |
-| 18 | [Subarray Sums II](https://cses.fi/problemset/task/1661) | [`Subarray Sums II.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20II.cpp) | [`1661`](https://cses.fi/problemset/task/1661) |
-| 19 | [Sum of Four Values](https://cses.fi/problemset/task/1642) | [`Sum of Four Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Four%20Values.cpp) | [`1642`](https://cses.fi/problemset/task/1642) |
-| 20 | [Sum of Three Values](https://cses.fi/problemset/task/1641) | [`Sum of Three Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Three%20Values.cpp) | [`1641`](https://cses.fi/problemset/task/1641) |
-| 21 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | [`Sum of Two Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Two%20Values.cpp) | [`1640`](https://cses.fi/problemset/task/1640) |
-| 22 | [Towers](https://cses.fi/problemset/task/1073) | [`Towers.cpp`](./Sorting%20and%20Searching/Towers.cpp) | [`1073`](https://cses.fi/problemset/task/1073) |
-| 23 | [Traffic Lights](https://cses.fi/problemset/task/1163) | [`Traffic Lights.cpp`](./Sorting%20and%20Searching/Traffic%20Lights.cpp) | [`1163`](https://cses.fi/problemset/task/1163) |
+| 02 | [Array Division](https://cses.fi/problemset/task/1085) | [`Array Division.cpp`](./Sorting%20and%20Searching/Array%20Division.cpp) | [`1085`](https://cses.fi/problemset/task/1085) |
+| 03 | [Collecting Numbers](https://cses.fi/problemset/task/2216) | [`Collecting Numbers.cpp`](./Sorting%20and%20Searching/Collecting%20Numbers.cpp) | [`2216`](https://cses.fi/problemset/task/2216) |
+| 04 | [Concert Tickets](https://cses.fi/problemset/task/1091) | [`Concert Tickets.cpp`](./Sorting%20and%20Searching/Concert%20Tickets.cpp) | [`1091`](https://cses.fi/problemset/task/1091) |
+| 05 | [Distinct Numbers](https://cses.fi/problemset/task/1621) | [`Distinct Numbers.cpp`](./Sorting%20and%20Searching/Distinct%20Numbers.cpp) | [`1621`](https://cses.fi/problemset/task/1621) |
+| 06 | [Factory Machines](https://cses.fi/problemset/task/1620) | [`Factory Machines.cpp`](./Sorting%20and%20Searching/Factory%20Machines.cpp) | [`1620`](https://cses.fi/problemset/task/1620) |
+| 07 | [Ferris Wheel](https://cses.fi/problemset/task/1090) | [`Ferris Wheel.cpp`](./Sorting%20and%20Searching/Ferris%20Wheel.cpp) | [`1090`](https://cses.fi/problemset/task/1090) |
+| 08 | [Josephus Problem I](https://cses.fi/problemset/task/2162) | [`Josephus Problem I.cpp`](./Sorting%20and%20Searching/Josephus%20Problem%20I.cpp) | [`2162`](https://cses.fi/problemset/task/2162) |
+| 09 | [Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | [`Maximum Subarray Sum.cpp`](./Sorting%20and%20Searching/Maximum%20Subarray%20Sum.cpp) | [`1643`](https://cses.fi/problemset/task/1643) |
+| 10 | [Missing Coin Sum](https://cses.fi/problemset/task/2183) | [`Missing Coin Sum.cpp`](./Sorting%20and%20Searching/Missing%20Coin%20Sum.cpp) | [`2183`](https://cses.fi/problemset/task/2183) |
+| 11 | [Movie Festival](https://cses.fi/problemset/task/1629) | [`Movie Festival.cpp`](./Sorting%20and%20Searching/Movie%20Festival.cpp) | [`1629`](https://cses.fi/problemset/task/1629) |
+| 12 | [Nearest Smaller Values](https://cses.fi/problemset/task/1645) | [`Nearest Smaller Values.cpp`](./Sorting%20and%20Searching/Nearest%20Smaller%20Values.cpp) | [`1645`](https://cses.fi/problemset/task/1645) |
+| 13 | [Playlist](https://cses.fi/problemset/task/1141) | [`Playlist.cpp`](./Sorting%20and%20Searching/Playlist.cpp) | [`1141`](https://cses.fi/problemset/task/1141) |
+| 14 | [Reading Books](https://cses.fi/problemset/task/1631) | [`Reading Books.cpp`](./Sorting%20and%20Searching/Reading%20Books.cpp) | [`1631`](https://cses.fi/problemset/task/1631) |
+| 15 | [Restaurant Customers](https://cses.fi/problemset/task/1619) | [`Restaurant Customers.cpp`](./Sorting%20and%20Searching/Restaurant%20Customers.cpp) | [`1619`](https://cses.fi/problemset/task/1619) |
+| 16 | [Room Allocation](https://cses.fi/problemset/task/1164) | [`Room Allocation.cpp`](./Sorting%20and%20Searching/Room%20Allocation.cpp) | [`1164`](https://cses.fi/problemset/task/1164) |
+| 17 | [Stick Lengths](https://cses.fi/problemset/task/1074) | [`Stick Lengths.cpp`](./Sorting%20and%20Searching/Stick%20Lengths.cpp) | [`1074`](https://cses.fi/problemset/task/1074) |
+| 18 | [Subarray Divisibility](https://cses.fi/problemset/task/1662) | [`Subarray Divisibility.cpp`](./Sorting%20and%20Searching/Subarray%20Divisibility.cpp) | [`1662`](https://cses.fi/problemset/task/1662) |
+| 19 | [Subarray Sums I](https://cses.fi/problemset/task/1660) | [`Subarray Sums I.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20I.cpp) | [`1660`](https://cses.fi/problemset/task/1660) |
+| 20 | [Subarray Sums II](https://cses.fi/problemset/task/1661) | [`Subarray Sums II.cpp`](./Sorting%20and%20Searching/Subarray%20Sums%20II.cpp) | [`1661`](https://cses.fi/problemset/task/1661) |
+| 21 | [Sum of Four Values](https://cses.fi/problemset/task/1642) | [`Sum of Four Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Four%20Values.cpp) | [`1642`](https://cses.fi/problemset/task/1642) |
+| 22 | [Sum of Three Values](https://cses.fi/problemset/task/1641) | [`Sum of Three Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Three%20Values.cpp) | [`1641`](https://cses.fi/problemset/task/1641) |
+| 23 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | [`Sum of Two Values.cpp`](./Sorting%20and%20Searching/Sum%20of%20Two%20Values.cpp) | [`1640`](https://cses.fi/problemset/task/1640) |
+| 24 | [Tasks and Deadlines](https://cses.fi/problemset/task/1630) | [`Tasks and Deadlines.cpp`](./Sorting%20and%20Searching/Tasks%20and%20Deadlines.cpp) | [`1630`](https://cses.fi/problemset/task/1630) |
+| 25 | [Towers](https://cses.fi/problemset/task/1073) | [`Towers.cpp`](./Sorting%20and%20Searching/Towers.cpp) | [`1073`](https://cses.fi/problemset/task/1073) |
+| 26 | [Traffic Lights](https://cses.fi/problemset/task/1163) | [`Traffic Lights.cpp`](./Sorting%20and%20Searching/Traffic%20Lights.cpp) | [`1163`](https://cses.fi/problemset/task/1163) |
 
 </details>
 
-### Dynamic Programming (`8`)
+### Dynamic Programming (`9`)
 
 <details open>
-<summary><b>Click to expand / collapse (8 problems)</b></summary>
+<summary><b>Click to expand / collapse (9 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
@@ -79,9 +83,10 @@ Total solved: 93
 | 03 | [Coin Combinations II](https://cses.fi/problemset/task/1636) | [`Coin Combinations II.cpp`](./Dynamic%20Programming/Coin%20Combinations%20II.cpp) | [`1636`](https://cses.fi/problemset/task/1636) |
 | 04 | [Dice Combinations](https://cses.fi/problemset/task/1633) | [`Dice Combinations.cpp`](./Dynamic%20Programming/Dice%20Combinations.cpp) | [`1633`](https://cses.fi/problemset/task/1633) |
 | 05 | [Grid Paths I](https://cses.fi/problemset/task/1638) | [`Grid Paths I.cpp`](./Dynamic%20Programming/Grid%20Paths%20I.cpp) | [`1638`](https://cses.fi/problemset/task/1638) |
-| 06 | [Minimizing Coins](https://cses.fi/problemset/task/1634) | [`Minimizing Coins.cpp`](./Dynamic%20Programming/Minimizing%20Coins.cpp) | [`1634`](https://cses.fi/problemset/task/1634) |
-| 07 | [Money Sums](https://cses.fi/problemset/task/1745) | [`Money Sums.cpp`](./Dynamic%20Programming/Money%20Sums.cpp) | [`1745`](https://cses.fi/problemset/task/1745) |
-| 08 | [Removing Digits](https://cses.fi/problemset/task/1637) | [`Removing Digits.cpp`](./Dynamic%20Programming/Removing%20Digits.cpp) | [`1637`](https://cses.fi/problemset/task/1637) |
+| 06 | [Increasing Subsequence](https://cses.fi/problemset/task/1145) | [`Increasing Subsequence.cpp`](./Dynamic%20Programming/Increasing%20Subsequence.cpp) | [`1145`](https://cses.fi/problemset/task/1145) |
+| 07 | [Minimizing Coins](https://cses.fi/problemset/task/1634) | [`Minimizing Coins.cpp`](./Dynamic%20Programming/Minimizing%20Coins.cpp) | [`1634`](https://cses.fi/problemset/task/1634) |
+| 08 | [Money Sums](https://cses.fi/problemset/task/1745) | [`Money Sums.cpp`](./Dynamic%20Programming/Money%20Sums.cpp) | [`1745`](https://cses.fi/problemset/task/1745) |
+| 09 | [Removing Digits](https://cses.fi/problemset/task/1637) | [`Removing Digits.cpp`](./Dynamic%20Programming/Removing%20Digits.cpp) | [`1637`](https://cses.fi/problemset/task/1637) |
 
 </details>
 
@@ -109,18 +114,19 @@ Total solved: 93
 
 </details>
 
-### Range Queries (`5`)
+### Range Queries (`6`)
 
 <details open>
-<summary><b>Click to expand / collapse (5 problems)</b></summary>
+<summary><b>Click to expand / collapse (6 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
 | 01 | [Dynamic Range Minimum Queries](https://cses.fi/problemset/task/1649) | [`Dynamic Range Minimum Queries.cpp`](./Range%20Queries/Dynamic%20Range%20Minimum%20Queries.cpp) | [`1649`](https://cses.fi/problemset/task/1649) |
 | 02 | [Dynamic Range Sum Queries](https://cses.fi/problemset/task/1648) | [`Dynamic Range Sum Queries.cpp`](./Range%20Queries/Dynamic%20Range%20Sum%20Queries.cpp) | [`1648`](https://cses.fi/problemset/task/1648) |
-| 03 | [Range Xor Queries](https://cses.fi/problemset/task/1650) | [`Range Xor Queries.cpp`](./Range%20Queries/Range%20Xor%20Queries.cpp) | [`1650`](https://cses.fi/problemset/task/1650) |
-| 04 | [Static Range Minimum Queries](https://cses.fi/problemset/task/1647) | [`Static Range Minimum Queries.cpp`](./Range%20Queries/Static%20Range%20Minimum%20Queries.cpp) | [`1647`](https://cses.fi/problemset/task/1647) |
-| 05 | [Static Range Sum Queries](https://cses.fi/problemset/task/1646) | [`Static Range Sum Queries.cpp`](./Range%20Queries/Static%20Range%20Sum%20Queries.cpp) | [`1646`](https://cses.fi/problemset/task/1646) |
+| 03 | [Forest Queries](https://cses.fi/problemset/task/1652) | [`Forest Queries.cpp`](./Range%20Queries/Forest%20Queries.cpp) | [`1652`](https://cses.fi/problemset/task/1652) |
+| 04 | [Range Xor Queries](https://cses.fi/problemset/task/1650) | [`Range Xor Queries.cpp`](./Range%20Queries/Range%20Xor%20Queries.cpp) | [`1650`](https://cses.fi/problemset/task/1650) |
+| 05 | [Static Range Minimum Queries](https://cses.fi/problemset/task/1647) | [`Static Range Minimum Queries.cpp`](./Range%20Queries/Static%20Range%20Minimum%20Queries.cpp) | [`1647`](https://cses.fi/problemset/task/1647) |
+| 06 | [Static Range Sum Queries](https://cses.fi/problemset/task/1646) | [`Static Range Sum Queries.cpp`](./Range%20Queries/Static%20Range%20Sum%20Queries.cpp) | [`1646`](https://cses.fi/problemset/task/1646) |
 
 </details>
 
@@ -201,16 +207,17 @@ Total solved: 93
 
 </details>
 
-### Sliding Window Problems (`3`)
+### Sliding Window Problems (`4`)
 
 <details open>
-<summary><b>Click to expand / collapse (3 problems)</b></summary>
+<summary><b>Click to expand / collapse (4 problems)</b></summary>
 
 | # | Problem | Solution | Task |
 | :-: | :-- | :-- | :-: |
-| 01 | [Sliding Window Minimum](https://cses.fi/problemset/task/3221) | [`Sliding Window Minimum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Minimum.cpp) | [`3221`](https://cses.fi/problemset/task/3221) |
-| 02 | [Sliding Window Sum](https://cses.fi/problemset/task/3220) | [`Sliding Window Sum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Sum.cpp) | [`3220`](https://cses.fi/problemset/task/3220) |
-| 03 | [Sliding Window Xor](https://cses.fi/problemset/task/3426) | [`Sliding Window Xor.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Xor.cpp) | [`3426`](https://cses.fi/problemset/task/3426) |
+| 01 | [Sliding Window Median](https://cses.fi/problemset/task/1076) | [`Sliding Window Median.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Median.cpp) | [`1076`](https://cses.fi/problemset/task/1076) |
+| 02 | [Sliding Window Minimum](https://cses.fi/problemset/task/3221) | [`Sliding Window Minimum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Minimum.cpp) | [`3221`](https://cses.fi/problemset/task/3221) |
+| 03 | [Sliding Window Sum](https://cses.fi/problemset/task/3220) | [`Sliding Window Sum.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Sum.cpp) | [`3220`](https://cses.fi/problemset/task/3220) |
+| 04 | [Sliding Window Xor](https://cses.fi/problemset/task/3426) | [`Sliding Window Xor.cpp`](./Sliding%20Window%20Problems/Sliding%20Window%20Xor.cpp) | [`3426`](https://cses.fi/problemset/task/3426) |
 
 </details>
 
